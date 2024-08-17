@@ -14,7 +14,7 @@ There are several ways you can contribute to TailGen:
 
 ### Reporting Bugs
 
-If you find a bug, please report it by [opening an issue](https://github.com/yourusername/tailgen/issues) on GitHub. Include as much detail as possible:
+If you find a bug, please report it by [opening an issue](https://github.com/nicholasikiroma/tailgen/issues) on GitHub. Include as much detail as possible:
 
 - The version of TailGen you are using
 - Steps to reproduce the issue
@@ -24,7 +24,7 @@ If you find a bug, please report it by [opening an issue](https://github.com/you
 
 ### Suggesting Features
 
-If you have a feature idea, we’d love to hear it! Please [open an issue](https://github.com/yourusername/tailgen/issues) to suggest new features. When making a suggestion:
+If you have a feature idea, we’d love to hear it! Please [open an issue](https://github.com/nicholasikiroma/tailgen/issues) to suggest new features. When making a suggestion:
 
 - Describe the feature in detail.
 - Explain why this feature would be useful.
@@ -43,7 +43,7 @@ If you'd like to contribute code, follow these steps:
 2. **Clone your fork** to your local machine:
 
     ```bash
-    git clone https://github.com/yourusername/tailgen.git
+    git clone https://github.com/nicholasikiroma/tailgen.git
     ```
 
 3. **Create a new branch** for your feature or fix:
@@ -92,7 +92,7 @@ Quality tests are crucial for maintaining the reliability of TailGen. If you're 
 
 ## Getting Help
 
-If you need any help while contributing, feel free to ask questions by [opening an issue](https://github.com/yourusername/tailgen/issues) or reaching out to the project maintainers.
+If you need any help while contributing, feel free to ask questions by [opening an issue](https://github.com/nicholasikiroma/tailgen/issues) or reaching out to the project maintainers.
 
 ## License
 
