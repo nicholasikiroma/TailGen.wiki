@@ -87,4 +87,4 @@ If you encounter any issues while using TailGen, please open an issue on our [Gi
 
 TailGen simplifies the process of setting up Flask or FastAPI projects with Tailwind CSS integration, allowing you to focus on building your application. For any questions or contributions, feel free to reach out through our [GitHub repository](https://github.com/nicholasikiroma/TailGen).
 
-[Back to Home](Home.md)
+[Back to Home](Home)
