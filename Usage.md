@@ -33,7 +33,7 @@ tailgen init --help
 tailgen init -f fastapi -o test_project
 ```
 
-This command generates a new Flask project named `myapp` with Tailwind CSS integration and initializes a Git repository.
+This command generates a new Flask project named `myapp` within a directory named `test_project` with Tailwind CSS integration and initializes a Git repository.
 
 ## Running the Development Server
 
@@ -74,7 +74,7 @@ Your application should now be running locally. You can access it by navigating 
 TailGen sets up Tailwind CSS for you using Node.js and NPM. To build your CSS files, open up another terminal and ensure you're in the project directory. Run the command:
 
 ```bash
-npx tailwindcss -i ./static/src/input.css -o ./static/dist/css/output.css --watch
+npm run build
 ```
 
 This will generate the necessary CSS files in your static directory, watch for changes in your CSS files, and rebuild them automatically.
