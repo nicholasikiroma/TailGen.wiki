@@ -64,10 +64,10 @@ flask run
 **For FastAPI:**
 
 ```bash
-fastapi dev main.py
+fastapi run
 ```
 
-Your application should now be running locally. You can access it by navigating to `http://127.0.0.1:5000` (for Flask) or `http://127.0.0.1:8000` (for FastAPI) in your web browser.
+Your application should now be running locally. You can access it by navigating to `http://127.0.0.1:5000` (for Flask) or `http://0.0.0.0:8000` (for FastAPI) in your web browser.
 
 ## Tailwind CSS Integration
 
