@@ -44,4 +44,4 @@ Contributions to TailGen are welcome! If you have ideas for new features, improv
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/nicholasikiroma/TailGen/licence) file for more details.
