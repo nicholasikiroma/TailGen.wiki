@@ -90,10 +90,6 @@ Quality tests are crucial for maintaining the reliability of TailGen. If you're 
 
 4. Include your tests in your pull request.
 
-## Code of Conduct
-
-This project adheres to a [Code of Conduct](Code_of_Conduct.md). By participating, you are expected to uphold this code. Please report unacceptable behavior to [your.email@example.com](mailto:your.email@example.com).
-
 ## Getting Help
 
 If you need any help while contributing, feel free to ask questions by [opening an issue](https://github.com/yourusername/tailgen/issues) or reaching out to the project maintainers.
